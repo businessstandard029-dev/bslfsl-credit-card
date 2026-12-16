@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a33">
+<title>BSLFSL | Credit Card Offer</title>
+<style>
+:root{--navy:#071a33;--navy2:#102b4d;--gold:#e5bd62;--cream:#fff8e8;--muted:#c8d3e2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0%,#1b416b 0,#071a33 55%,#040d1b 100%);font-family:Arial,"Noto Sans Devanagari",sans-serif;color:#fff;display:flex;align-items:center;justify-content:center;padding:22px}
+.poster{width:100%;max-width:520px;border:1px solid rgba(229,189,98,.55);border-radius:25px;overflow:hidden;background:linear-gradient(160deg,rgba(16,43,77,.98),rgba(4,15,30,.99));box-shadow:0 22px 70px #0008}
+.top{padding:25px 24px 12px;text-align:center}
+.brand{font-size:27px;font-weight:900;letter-spacing:2px;color:var(--gold)}
+.brandline{font-size:11px;letter-spacing:1.3px;color:var(--muted);margin-top:5px}
+.pill{display:inline-block;margin-top:20px;padding:8px 15px;border:1px solid var(--gold);border-radius:30px;color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:.7px}
+h1{font-size:31px;line-height:1.25;margin:17px 0 8px}
+h1 span{color:var(--gold)}
+.sub{color:var(--muted);font-size:15px;line-height:1.65;margin:0 auto;max-width:390px}
+.cardarea{padding:18px 24px 10px}
+.creditcard{position:relative;margin:auto;max-width:390px;aspect-ratio:1.62;border-radius:17px;padding:20px;background:linear-gradient(125deg,#d6b05d,#f3d98e 45%,#9e762e);color:#14243a;box-shadow:0 14px 28px #0006;transform:rotate(-2deg)}
+.chip{width:43px;height:32px;border:1px solid #80632e;border-radius:7px;background:linear-gradient(135deg,#f8e7b3,#b58b3d);margin-top:18px}
+.cardname{position:absolute;left:20px;bottom:18px;font-size:12px;font-weight:800;letter-spacing:1.2px}
+.cardtag{position:absolute;right:18px;bottom:18px;font-size:11px;font-weight:bold}
+.offer{margin:22px 24px 0;padding:18px;border:1px solid rgba(229,189,98,.55);border-radius:17px;background:#ffffff0b;text-align:center}
+.offerlabel{font-size:13px;color:var(--muted)}
+.amount{font-size:42px;font-weight:900;color:var(--gold);margin:5px 0}
+.amount small{font-size:15px;color:#fff;font-weight:600}
+.offerdesc{font-size:15px;line-height:1.55}
+.points{padding:19px 28px 5px;display:grid;gap:11px}
+.point{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;color:#eef3fa}
+.tick{color:var(--gold);font-weight:900}
+.cta{display:block;margin:22px 24px 12px;padding:16px;text-align:center;text-decoration:none;border-radius:12px;background:linear-gradient(90deg,#e2b95d,#f5d98f);color:#071a33;font-size:18px;font-weight:900;letter-spacing:.5px;box-shadow:0 7px 20px #0005}
+.cta:active{transform:translateY(1px)}
+.phone{text-align:center;font-size:17px;font-weight:bold;color:var(--gold);padding:5px 20px 17px}
+.disclaimer{padding:14px 20px 19px;background:#030b16;color:#aebbc9;font-size:10.5px;line-height:1.55;text-align:center}
+@media(max-width:380px){h1{font-size:26px}.amount{font-size:36px}.top{padding-top:20px}}
+</style>
+</head>
+<body>
+<main class="poster">
+  <header class="top">
+    <div class="brand">BSLFSL</div>
+    <div class="brandline">BUSINESS STANDARD LOAN FINANCIAL SERVICES LTD.</div>
+    <div class="pill">CREDIT CARD APPLICATION</div>
+    <h1>तुमचा CIBIL स्कोअर कमी आहे?<br><span>अर्जाची संधी मिळवा!</span></h1>
+    <p class="sub">Credit Card साठी अर्ज करा. तुमच्या पात्रतेनुसार आणि कार्ड जारी करणाऱ्या संस्थेच्या मंजुरीनुसार सुविधा उपलब्ध.</p>
+  </header>
+  <section class="cardarea" aria-label="Credit card illustration">
+    <div class="creditcard">
+      <div style="font-weight:900;letter-spacing:1px">BSLFSL FINANCIAL</div>
+      <div class="chip"></div>
+      <div class="cardname">CREDIT CARD</div>
+      <div class="cardtag">OFFER 2000 *</div>
+    </div>
+  </section>
+  <section class="offer">
+    <div class="offerlabel">तुम्ही दिलेल्या ऑफरच्या माहितीनुसार</div>
+    <div class="amount">₹2,000 <small>शुल्क*</small></div>
+    <div class="offerdesc">₹2,000 क्रेडिट लिमिटच्या कार्डसाठी अर्जाची संधी*</div>
+  </section>
+  <section class="points">
+    <div class="point"><span class="tick">✓</span><span>कमी CIBIL स्कोअर असलेल्या ग्राहकांसाठी अर्ज करता येऊ शकतो.</span></div>
+    <div class="point"><span class="tick">✓</span><span>अर्ज करण्यापूर्वी शुल्क, अटी आणि परतावा धोरण तपासा.</span></div>
+    <div class="point"><span class="tick">✓</span><span>कार्ड मंजुरी ही संबंधित कार्ड जारी करणाऱ्या संस्थेच्या निर्णयावर अवलंबून आहे.</span></div>
+  </section>
+  <a class="cta" href="https://application.werize.com/fdccViralLink?PID=1df1a650-71ba-4544-b640-592358956fd6" target="_blank" rel="noopener noreferrer">APPLY NOW  ↗</a>
+  <div class="phone">अधिक माहितीसाठी: 8080225139</div>
+  <footer class="disclaimer">
+    *₹2,000 शुल्क व ₹2,000 क्रेडिट लिमिटची माहिती जाहिरात देणाऱ्याने दिलेल्या ऑफरवर आधारित आहे. अर्ज करण्यापूर्वी अधिकृत अर्ज पेजवर शुल्क, पात्रता, कार्ड जारी करणारी संस्था, व्याज/शुल्क आणि रिफंड अटी स्वतः तपासा. कार्ड मिळण्याची किंवा CIBIL स्कोअर 750+ होण्याची हमी 100 %. CIBIL स्कोअर सुधारण्यास वेळ लागू शकतो आणि तो क्रेडिट इतिहास व परतफेडीच्या वर्तनावर अवलंबून असतो.
+  </footer>
+</main>
+</body>
+</html>
